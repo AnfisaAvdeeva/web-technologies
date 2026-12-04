@@ -8,7 +8,7 @@ function twoSum(nums, target) {
     }
 }
 
-const nums = [2, 7, 11, 15];
+const nums = [2, 3, 7, 11, 6, 15];
 const target = 9;
 const result = twoSum(nums, target);
 console.log(result); 
